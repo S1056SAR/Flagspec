@@ -5,6 +5,6 @@ export async function renderCheckoutButton(userId: string, anonId: string) {
   const enabled = flagsmith.hasFeature("checkout_cta_copy");
   // Bug (FS002): trackEvent uses a different identifier than exposure
   const expFlag = flagsmith.getExperimentFlag("checkout_cta_copy", userId);
-  flagsmith.trackEvent("checkout_completed", { identifier: anonId });
+  flagsmith.trackEvent("Checkout_Completed", { identifier: anonId });
   return { enabled, variant: expFlag.value };
 }
