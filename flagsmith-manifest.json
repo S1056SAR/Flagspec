@@ -1,0 +1,2097 @@
+{
+  "project_id": 1,
+  "env_key": "nG8foQnK6zmoYBxfnQdMuJ",
+  "features": [
+    {
+      "id": 1,
+      "name": "placebo_prove_fs002_broken_1795897039",
+      "type": "MULTIVARIATE",
+      "default_enabled": true,
+      "initial_value": "control",
+      "created_date": "2026-11-28T20:17:19.754714Z",
+      "description": null,
+      "tags": [],
+      "multivariate_options": [],
+      "is_archived": false,
+      "owners": [
+        {
+          "id": 1,
+          "email": "admin@flagspec.local",
+          "first_name": "FlagSpec",
+          "last_name": "Admin",
+          "last_login": "2026-11-29T05:41:11.754828Z",
+          "uuid": "51f2df78-34e9-43ad-b152-9e90e477fbcb"
+        }
+      ],
+      "group_owners": [],
+      "uuid": "cd960fe7-9c66-4fea-ba13-16d9174fc45f",
+      "project": 1,
+      "environment_feature_state": null,
+      "segment_feature_state": null,
+      "num_segment_overrides": 0,
+      "num_identity_overrides": null,
+      "is_num_identity_overrides_complete": true,
+      "is_server_key_only": false,
+      "last_modified_in_any_environment": null,
+      "last_modified_in_current_environment": null,
+      "metadata": [],
+      "code_references_counts": []
+    },
+    {
+      "id": 34,
+      "name": "placebo_prove_fs002_broken_1795931026",
+      "type": "MULTIVARIATE",
+      "default_enabled": true,
+      "initial_value": "control",
+      "created_date": "2026-11-29T05:43:46.833372Z",
+      "description": null,
+      "tags": [],
+      "multivariate_options": [
+        {
+          "id": 1,
+          "uuid": "7c98a5ad-bcc4-4734-b9d1-96ba0f55d62c",
+          "type": "unicode",
+          "integer_value": null,
+          "string_value": "variant_b",
+          "boolean_value": null,
+          "default_percentage_allocation": 50.0,
+          "key": "variant_b",
+          "feature": 34
+        }
+      ],
+      "is_archived": false,
+      "owners": [
+        {
+          "id": 1,
+          "email": "admin@flagspec.local",
+          "first_name": "FlagSpec",
+          "last_name": "Admin",
+          "last_login": "2026-11-29T05:41:11.754828Z",
+          "uuid": "51f2df78-34e9-43ad-b152-9e90e477fbcb"
+        }
+      ],
+      "group_owners": [],
+      "uuid": "c1062dfa-94b5-4409-8dbb-d711b775d7f4",
+      "project": 1,
+      "environment_feature_state": null,
+      "segment_feature_state": null,
+      "num_segment_overrides": 0,
+      "num_identity_overrides": null,
+      "is_num_identity_overrides_complete": true,
+      "is_server_key_only": false,
+      "last_modified_in_any_environment": null,
+      "last_modified_in_current_environment": null,
+      "metadata": [],
+      "code_references_counts": []
+    },
+    {
+      "id": 35,
+      "name": "placebo_prove_fs002_fixed_1795931049",
+      "type": "MULTIVARIATE",
+      "default_enabled": true,
+      "initial_value": "control",
+      "created_date": "2026-11-29T05:44:09.199953Z",
+      "description": null,
+      "tags": [],
+      "multivariate_options": [
+        {
+          "id": 2,
+          "uuid": "195f67c6-08c4-4122-8818-c14b9b717ef7",
+          "type": "unicode",
+          "integer_value": null,
+          "string_value": "variant_b",
+          "boolean_value": null,
+          "default_percentage_allocation": 50.0,
+          "key": "variant_b",
+          "feature": 35
+        }
+      ],
+      "is_archived": false,
+      "owners": [
+        {
+          "id": 1,
+          "email": "admin@flagspec.local",
+          "first_name": "FlagSpec",
+          "last_name": "Admin",
+          "last_login": "2026-11-29T05:41:11.754828Z",
+          "uuid": "51f2df78-34e9-43ad-b152-9e90e477fbcb"
+        }
+      ],
+      "group_owners": [],
+      "uuid": "582aa9da-b179-4a43-a7c2-a16676a4a8b7",
+      "project": 1,
+      "environment_feature_state": null,
+      "segment_feature_state": null,
+      "num_segment_overrides": 0,
+      "num_identity_overrides": null,
+      "is_num_identity_overrides_complete": true,
+      "is_server_key_only": false,
+      "last_modified_in_any_environment": null,
+      "last_modified_in_current_environment": null,
+      "metadata": [],
+      "code_references_counts": []
+    },
+    {
+      "id": 36,
+      "name": "placebo_prove_fs002_broken_1795931138",
+      "type": "MULTIVARIATE",
+      "default_enabled": true,
+      "initial_value": "control",
+      "created_date": "2026-11-29T05:45:42.824557Z",
+      "description": null,
+      "tags": [],
+      "multivariate_options": [
+        {
+          "id": 3,
+          "uuid": "dc9eaba8-2426-4527-9244-3c954b1700a1",
+          "type": "unicode",
+          "integer_value": null,
+          "string_value": "variant_b",
+          "boolean_value": null,
+          "default_percentage_allocation": 50.0,
+          "key": "variant_b",
+          "feature": 36
+        }
+      ],
+      "is_archived": false,
+      "owners": [
+        {
+          "id": 1,
+          "email": "admin@flagspec.local",
+          "first_name": "FlagSpec",
+          "last_name": "Admin",
+          "last_login": "2026-11-29T05:41:11.754828Z",
+          "uuid": "51f2df78-34e9-43ad-b152-9e90e477fbcb"
+        }
+      ],
+      "group_owners": [],
+      "uuid": "f87478de-dc69-44ca-87ad-b3a60f08d850",
+      "project": 1,
+      "environment_feature_state": null,
+      "segment_feature_state": null,
+      "num_segment_overrides": 0,
+      "num_identity_overrides": null,
+      "is_num_identity_overrides_complete": true,
+      "is_server_key_only": false,
+      "last_modified_in_any_environment": null,
+      "last_modified_in_current_environment": null,
+      "metadata": [],
+      "code_references_counts": []
+    },
+    {
+      "id": 37,
+      "name": "placebo_prove_fs002_fixed_1795931218",
+      "type": "MULTIVARIATE",
+      "default_enabled": true,
+      "initial_value": "control",
+      "created_date": "2026-11-29T05:47:00.057390Z",
+      "description": null,
+      "tags": [],
+      "multivariate_options": [
+        {
+          "id": 4,
+          "uuid": "f738ebd5-6470-45fa-9716-3a95692e01b2",
+          "type": "unicode",
+          "integer_value": null,
+          "string_value": "variant_b",
+          "boolean_value": null,
+          "default_percentage_allocation": 50.0,
+          "key": "variant_b",
+          "feature": 37
+        }
+      ],
+      "is_archived": false,
+      "owners": [
+        {
+          "id": 1,
+          "email": "admin@flagspec.local",
+          "first_name": "FlagSpec",
+          "last_name": "Admin",
+          "last_login": "2026-11-29T05:41:11.754828Z",
+          "uuid": "51f2df78-34e9-43ad-b152-9e90e477fbcb"
+        }
+      ],
+      "group_owners": [],
+      "uuid": "832233a7-7f01-447c-b77c-437ff14604a9",
+      "project": 1,
+      "environment_feature_state": null,
+      "segment_feature_state": null,
+      "num_segment_overrides": 0,
+      "num_identity_overrides": null,
+      "is_num_identity_overrides_complete": true,
+      "is_server_key_only": false,
+      "last_modified_in_any_environment": null,
+      "last_modified_in_current_environment": null,
+      "metadata": [],
+      "code_references_counts": []
+    },
+    {
+      "id": 38,
+      "name": "placebo_prove_fs002_broken_1795931990",
+      "type": "MULTIVARIATE",
+      "default_enabled": true,
+      "initial_value": "control",
+      "created_date": "2026-11-29T05:59:52.448510Z",
+      "description": null,
+      "tags": [],
+      "multivariate_options": [
+        {
+          "id": 5,
+          "uuid": "976b9615-4531-45b0-8d1d-b56070907f09",
+          "type": "unicode",
+          "integer_value": null,
+          "string_value": "variant_b",
+          "boolean_value": null,
+          "default_percentage_allocation": 50.0,
+          "key": "variant_b",
+          "feature": 38
+        }
+      ],
+      "is_archived": false,
+      "owners": [
+        {
+          "id": 1,
+          "email": "admin@flagspec.local",
+          "first_name": "FlagSpec",
+          "last_name": "Admin",
+          "last_login": "2026-11-29T05:41:11.754828Z",
+          "uuid": "51f2df78-34e9-43ad-b152-9e90e477fbcb"
+        }
+      ],
+      "group_owners": [],
+      "uuid": "39a6bfde-f083-439b-9116-38acb2047dab",
+      "project": 1,
+      "environment_feature_state": null,
+      "segment_feature_state": null,
+      "num_segment_overrides": 0,
+      "num_identity_overrides": null,
+      "is_num_identity_overrides_complete": true,
+      "is_server_key_only": false,
+      "last_modified_in_any_environment": null,
+      "last_modified_in_current_environment": null,
+      "metadata": [],
+      "code_references_counts": []
+    },
+    {
+      "id": 39,
+      "name": "placebo_prove_fs002_fixed_1795932010",
+      "type": "MULTIVARIATE",
+      "default_enabled": true,
+      "initial_value": "control",
+      "created_date": "2026-11-29T06:00:10.643223Z",
+      "description": null,
+      "tags": [],
+      "multivariate_options": [
+        {
+          "id": 6,
+          "uuid": "620ae81f-d77b-4822-ac5a-aee9cbd640be",
+          "type": "unicode",
+          "integer_value": null,
+          "string_value": "variant_b",
+          "boolean_value": null,
+          "default_percentage_allocation": 50.0,
+          "key": "variant_b",
+          "feature": 39
+        }
+      ],
+      "is_archived": false,
+      "owners": [
+        {
+          "id": 1,
+          "email": "admin@flagspec.local",
+          "first_name": "FlagSpec",
+          "last_name": "Admin",
+          "last_login": "2026-11-29T05:41:11.754828Z",
+          "uuid": "51f2df78-34e9-43ad-b152-9e90e477fbcb"
+        }
+      ],
+      "group_owners": [],
+      "uuid": "b2fb68f7-5670-4512-85c1-38a4ceceaee2",
+      "project": 1,
+      "environment_feature_state": null,
+      "segment_feature_state": null,
+      "num_segment_overrides": 0,
+      "num_identity_overrides": null,
+      "is_num_identity_overrides_complete": true,
+      "is_server_key_only": false,
+      "last_modified_in_any_environment": null,
+      "last_modified_in_current_environment": null,
+      "metadata": [],
+      "code_references_counts": []
+    },
+    {
+      "id": 40,
+      "name": "placebo_prove_fs002_broken_1795932115",
+      "type": "MULTIVARIATE",
+      "default_enabled": true,
+      "initial_value": "control",
+      "created_date": "2026-11-29T06:01:56.221807Z",
+      "description": null,
+      "tags": [],
+      "multivariate_options": [
+        {
+          "id": 7,
+          "uuid": "e2ea1c60-c8ce-44ab-8b86-4bdf3f6abc00",
+          "type": "unicode",
+          "integer_value": null,
+          "string_value": "variant_b",
+          "boolean_value": null,
+          "default_percentage_allocation": 50.0,
+          "key": "variant_b",
+          "feature": 40
+        }
+      ],
+      "is_archived": false,
+      "owners": [
+        {
+          "id": 1,
+          "email": "admin@flagspec.local",
+          "first_name": "FlagSpec",
+          "last_name": "Admin",
+          "last_login": "2026-11-29T05:41:11.754828Z",
+          "uuid": "51f2df78-34e9-43ad-b152-9e90e477fbcb"
+        }
+      ],
+      "group_owners": [],
+      "uuid": "a076ddb7-f8e8-4be1-b41b-60490c898bb4",
+      "project": 1,
+      "environment_feature_state": null,
+      "segment_feature_state": null,
+      "num_segment_overrides": 0,
+      "num_identity_overrides": null,
+      "is_num_identity_overrides_complete": true,
+      "is_server_key_only": false,
+      "last_modified_in_any_environment": null,
+      "last_modified_in_current_environment": null,
+      "metadata": [],
+      "code_references_counts": []
+    },
+    {
+      "id": 41,
+      "name": "placebo_prove_fs002_fixed_1795932128",
+      "type": "MULTIVARIATE",
+      "default_enabled": true,
+      "initial_value": "control",
+      "created_date": "2026-11-29T06:02:08.574180Z",
+      "description": null,
+      "tags": [],
+      "multivariate_options": [
+        {
+          "id": 8,
+          "uuid": "97970668-2af6-4158-bfa7-3772388d12cf",
+          "type": "unicode",
+          "integer_value": null,
+          "string_value": "variant_b",
+          "boolean_value": null,
+          "default_percentage_allocation": 50.0,
+          "key": "variant_b",
+          "feature": 41
+        }
+      ],
+      "is_archived": false,
+      "owners": [
+        {
+          "id": 1,
+          "email": "admin@flagspec.local",
+          "first_name": "FlagSpec",
+          "last_name": "Admin",
+          "last_login": "2026-11-29T05:41:11.754828Z",
+          "uuid": "51f2df78-34e9-43ad-b152-9e90e477fbcb"
+        }
+      ],
+      "group_owners": [],
+      "uuid": "171951d9-94d6-4259-a11b-89a4ab44597a",
+      "project": 1,
+      "environment_feature_state": null,
+      "segment_feature_state": null,
+      "num_segment_overrides": 0,
+      "num_identity_overrides": null,
+      "is_num_identity_overrides_complete": true,
+      "is_server_key_only": false,
+      "last_modified_in_any_environment": null,
+      "last_modified_in_current_environment": null,
+      "metadata": [],
+      "code_references_counts": []
+    },
+    {
+      "id": 42,
+      "name": "placebo_prove_fs002_broken_1795932189",
+      "type": "MULTIVARIATE",
+      "default_enabled": true,
+      "initial_value": "control",
+      "created_date": "2026-11-29T06:03:10.260733Z",
+      "description": null,
+      "tags": [],
+      "multivariate_options": [
+        {
+          "id": 9,
+          "uuid": "d8ae95ce-a449-4159-b629-90ee3c540a87",
+          "type": "unicode",
+          "integer_value": null,
+          "string_value": "variant_b",
+          "boolean_value": null,
+          "default_percentage_allocation": 50.0,
+          "key": "variant_b",
+          "feature": 42
+        }
+      ],
+      "is_archived": false,
+      "owners": [
+        {
+          "id": 1,
+          "email": "admin@flagspec.local",
+          "first_name": "FlagSpec",
+          "last_name": "Admin",
+          "last_login": "2026-11-29T05:41:11.754828Z",
+          "uuid": "51f2df78-34e9-43ad-b152-9e90e477fbcb"
+        }
+      ],
+      "group_owners": [],
+      "uuid": "56d8d257-33b4-4e50-bb00-73a3647d573f",
+      "project": 1,
+      "environment_feature_state": null,
+      "segment_feature_state": null,
+      "num_segment_overrides": 0,
+      "num_identity_overrides": null,
+      "is_num_identity_overrides_complete": true,
+      "is_server_key_only": false,
+      "last_modified_in_any_environment": null,
+      "last_modified_in_current_environment": null,
+      "metadata": [],
+      "code_references_counts": []
+    },
+    {
+      "id": 43,
+      "name": "placebo_prove_fs002_fixed_1795932209",
+      "type": "MULTIVARIATE",
+      "default_enabled": true,
+      "initial_value": "control",
+      "created_date": "2026-11-29T06:03:30.456518Z",
+      "description": null,
+      "tags": [],
+      "multivariate_options": [
+        {
+          "id": 10,
+          "uuid": "af61f895-3859-4842-9171-318703eeea16",
+          "type": "unicode",
+          "integer_value": null,
+          "string_value": "variant_b",
+          "boolean_value": null,
+          "default_percentage_allocation": 50.0,
+          "key": "variant_b",
+          "feature": 43
+        }
+      ],
+      "is_archived": false,
+      "owners": [
+        {
+          "id": 1,
+          "email": "admin@flagspec.local",
+          "first_name": "FlagSpec",
+          "last_name": "Admin",
+          "last_login": "2026-11-29T05:41:11.754828Z",
+          "uuid": "51f2df78-34e9-43ad-b152-9e90e477fbcb"
+        }
+      ],
+      "group_owners": [],
+      "uuid": "16cff860-efad-47eb-b229-2d68c7aaac8a",
+      "project": 1,
+      "environment_feature_state": null,
+      "segment_feature_state": null,
+      "num_segment_overrides": 0,
+      "num_identity_overrides": null,
+      "is_num_identity_overrides_complete": true,
+      "is_server_key_only": false,
+      "last_modified_in_any_environment": null,
+      "last_modified_in_current_environment": null,
+      "metadata": [],
+      "code_references_counts": []
+    },
+    {
+      "id": 44,
+      "name": "placebo_prove_fs002_broken_1795932402",
+      "type": "MULTIVARIATE",
+      "default_enabled": true,
+      "initial_value": "control",
+      "created_date": "2026-11-29T06:06:43.281728Z",
+      "description": null,
+      "tags": [],
+      "multivariate_options": [
+        {
+          "id": 11,
+          "uuid": "e7dd3e52-5dc3-40a9-b088-311beed49447",
+          "type": "unicode",
+          "integer_value": null,
+          "string_value": "variant_b",
+          "boolean_value": null,
+          "default_percentage_allocation": 50.0,
+          "key": "variant_b",
+          "feature": 44
+        }
+      ],
+      "is_archived": false,
+      "owners": [
+        {
+          "id": 1,
+          "email": "admin@flagspec.local",
+          "first_name": "FlagSpec",
+          "last_name": "Admin",
+          "last_login": "2026-11-29T05:41:11.754828Z",
+          "uuid": "51f2df78-34e9-43ad-b152-9e90e477fbcb"
+        }
+      ],
+      "group_owners": [],
+      "uuid": "1696cb2d-1fca-48ab-9870-7060e1787adb",
+      "project": 1,
+      "environment_feature_state": null,
+      "segment_feature_state": null,
+      "num_segment_overrides": 0,
+      "num_identity_overrides": null,
+      "is_num_identity_overrides_complete": true,
+      "is_server_key_only": false,
+      "last_modified_in_any_environment": null,
+      "last_modified_in_current_environment": null,
+      "metadata": [],
+      "code_references_counts": []
+    },
+    {
+      "id": 45,
+      "name": "placebo_prove_fs002_fixed_1795932438",
+      "type": "MULTIVARIATE",
+      "default_enabled": true,
+      "initial_value": "control",
+      "created_date": "2026-11-29T06:07:18.605502Z",
+      "description": null,
+      "tags": [],
+      "multivariate_options": [
+        {
+          "id": 12,
+          "uuid": "159e8d39-7bb8-446f-9336-7dbd44d04f78",
+          "type": "unicode",
+          "integer_value": null,
+          "string_value": "variant_b",
+          "boolean_value": null,
+          "default_percentage_allocation": 50.0,
+          "key": "variant_b",
+          "feature": 45
+        }
+      ],
+      "is_archived": false,
+      "owners": [
+        {
+          "id": 1,
+          "email": "admin@flagspec.local",
+          "first_name": "FlagSpec",
+          "last_name": "Admin",
+          "last_login": "2026-11-29T05:41:11.754828Z",
+          "uuid": "51f2df78-34e9-43ad-b152-9e90e477fbcb"
+        }
+      ],
+      "group_owners": [],
+      "uuid": "4ca441bd-c91b-4c55-8dd0-8f23315dbf78",
+      "project": 1,
+      "environment_feature_state": null,
+      "segment_feature_state": null,
+      "num_segment_overrides": 0,
+      "num_identity_overrides": null,
+      "is_num_identity_overrides_complete": true,
+      "is_server_key_only": false,
+      "last_modified_in_any_environment": null,
+      "last_modified_in_current_environment": null,
+      "metadata": [],
+      "code_references_counts": []
+    },
+    {
+      "id": 46,
+      "name": "placebo_prove_fs002_broken_1795932515",
+      "type": "MULTIVARIATE",
+      "default_enabled": true,
+      "initial_value": "control",
+      "created_date": "2026-11-29T06:08:35.533166Z",
+      "description": null,
+      "tags": [],
+      "multivariate_options": [
+        {
+          "id": 13,
+          "uuid": "4429ec57-4eda-4780-861b-6179810b3944",
+          "type": "unicode",
+          "integer_value": null,
+          "string_value": "variant_b",
+          "boolean_value": null,
+          "default_percentage_allocation": 50.0,
+          "key": "variant_b",
+          "feature": 46
+        }
+      ],
+      "is_archived": false,
+      "owners": [
+        {
+          "id": 1,
+          "email": "admin@flagspec.local",
+          "first_name": "FlagSpec",
+          "last_name": "Admin",
+          "last_login": "2026-11-29T05:41:11.754828Z",
+          "uuid": "51f2df78-34e9-43ad-b152-9e90e477fbcb"
+        }
+      ],
+      "group_owners": [],
+      "uuid": "c9886c59-1d5d-4cb1-90cd-44002d7bbb0a",
+      "project": 1,
+      "environment_feature_state": null,
+      "segment_feature_state": null,
+      "num_segment_overrides": 0,
+      "num_identity_overrides": null,
+      "is_num_identity_overrides_complete": true,
+      "is_server_key_only": false,
+      "last_modified_in_any_environment": null,
+      "last_modified_in_current_environment": null,
+      "metadata": [],
+      "code_references_counts": []
+    },
+    {
+      "id": 47,
+      "name": "placebo_prove_fs002_fixed_1795932543",
+      "type": "MULTIVARIATE",
+      "default_enabled": true,
+      "initial_value": "control",
+      "created_date": "2026-11-29T06:09:03.324624Z",
+      "description": null,
+      "tags": [],
+      "multivariate_options": [
+        {
+          "id": 14,
+          "uuid": "a547827a-45ae-414a-ada3-edb00deabdb9",
+          "type": "unicode",
+          "integer_value": null,
+          "string_value": "variant_b",
+          "boolean_value": null,
+          "default_percentage_allocation": 50.0,
+          "key": "variant_b",
+          "feature": 47
+        }
+      ],
+      "is_archived": false,
+      "owners": [
+        {
+          "id": 1,
+          "email": "admin@flagspec.local",
+          "first_name": "FlagSpec",
+          "last_name": "Admin",
+          "last_login": "2026-11-29T05:41:11.754828Z",
+          "uuid": "51f2df78-34e9-43ad-b152-9e90e477fbcb"
+        }
+      ],
+      "group_owners": [],
+      "uuid": "46825b60-38f9-488c-bf23-9648a8eb0b4d",
+      "project": 1,
+      "environment_feature_state": null,
+      "segment_feature_state": null,
+      "num_segment_overrides": 0,
+      "num_identity_overrides": null,
+      "is_num_identity_overrides_complete": true,
+      "is_server_key_only": false,
+      "last_modified_in_any_environment": null,
+      "last_modified_in_current_environment": null,
+      "metadata": [],
+      "code_references_counts": []
+    },
+    {
+      "id": 48,
+      "name": "placebo_aa_baseline_1795940182",
+      "type": "MULTIVARIATE",
+      "default_enabled": true,
+      "initial_value": "control",
+      "created_date": "2026-11-29T08:16:25.135383Z",
+      "description": null,
+      "tags": [],
+      "multivariate_options": [
+        {
+          "id": 15,
+          "uuid": "2163ec11-c826-49fc-8240-3f2014a7fbae",
+          "type": "unicode",
+          "integer_value": null,
+          "string_value": "variant_b",
+          "boolean_value": null,
+          "default_percentage_allocation": 50.0,
+          "key": "variant_b",
+          "feature": 48
+        }
+      ],
+      "is_archived": false,
+      "owners": [
+        {
+          "id": 1,
+          "email": "admin@flagspec.local",
+          "first_name": "FlagSpec",
+          "last_name": "Admin",
+          "last_login": "2026-11-29T05:41:11.754828Z",
+          "uuid": "51f2df78-34e9-43ad-b152-9e90e477fbcb"
+        }
+      ],
+      "group_owners": [],
+      "uuid": "e11bf6de-7000-4f5d-8c20-9fe85a82f23c",
+      "project": 1,
+      "environment_feature_state": null,
+      "segment_feature_state": null,
+      "num_segment_overrides": 0,
+      "num_identity_overrides": null,
+      "is_num_identity_overrides_complete": true,
+      "is_server_key_only": false,
+      "last_modified_in_any_environment": null,
+      "last_modified_in_current_environment": null,
+      "metadata": [],
+      "code_references_counts": []
+    },
+    {
+      "id": 49,
+      "name": "placebo_crash_on_b_1795940322",
+      "type": "MULTIVARIATE",
+      "default_enabled": true,
+      "initial_value": "control",
+      "created_date": "2026-11-29T08:18:43.585274Z",
+      "description": null,
+      "tags": [],
+      "multivariate_options": [
+        {
+          "id": 16,
+          "uuid": "809a20c6-4865-452e-849d-b532f7eb88dc",
+          "type": "unicode",
+          "integer_value": null,
+          "string_value": "variant_b",
+          "boolean_value": null,
+          "default_percentage_allocation": 50.0,
+          "key": "variant_b",
+          "feature": 49
+        }
+      ],
+      "is_archived": false,
+      "owners": [
+        {
+          "id": 1,
+          "email": "admin@flagspec.local",
+          "first_name": "FlagSpec",
+          "last_name": "Admin",
+          "last_login": "2026-11-29T05:41:11.754828Z",
+          "uuid": "51f2df78-34e9-43ad-b152-9e90e477fbcb"
+        }
+      ],
+      "group_owners": [],
+      "uuid": "2c8b9220-8fac-4d31-a81d-b76982dd1919",
+      "project": 1,
+      "environment_feature_state": null,
+      "segment_feature_state": null,
+      "num_segment_overrides": 0,
+      "num_identity_overrides": null,
+      "is_num_identity_overrides_complete": true,
+      "is_server_key_only": false,
+      "last_modified_in_any_environment": null,
+      "last_modified_in_current_environment": null,
+      "metadata": [],
+      "code_references_counts": []
+    },
+    {
+      "id": 50,
+      "name": "placebo_identity_churn_bot_skew_1795940456",
+      "type": "MULTIVARIATE",
+      "default_enabled": true,
+      "initial_value": "control",
+      "created_date": "2026-11-29T08:20:57.760110Z",
+      "description": null,
+      "tags": [],
+      "multivariate_options": [
+        {
+          "id": 17,
+          "uuid": "b38644c4-953d-44c2-8c32-cc3385437d29",
+          "type": "unicode",
+          "integer_value": null,
+          "string_value": "variant_b",
+          "boolean_value": null,
+          "default_percentage_allocation": 50.0,
+          "key": "variant_b",
+          "feature": 50
+        }
+      ],
+      "is_archived": false,
+      "owners": [
+        {
+          "id": 1,
+          "email": "admin@flagspec.local",
+          "first_name": "FlagSpec",
+          "last_name": "Admin",
+          "last_login": "2026-11-29T05:41:11.754828Z",
+          "uuid": "51f2df78-34e9-43ad-b152-9e90e477fbcb"
+        }
+      ],
+      "group_owners": [],
+      "uuid": "2622c9fa-8779-4d8e-9944-ae46825066ae",
+      "project": 1,
+      "environment_feature_state": null,
+      "segment_feature_state": null,
+      "num_segment_overrides": 0,
+      "num_identity_overrides": null,
+      "is_num_identity_overrides_complete": true,
+      "is_server_key_only": false,
+      "last_modified_in_any_environment": null,
+      "last_modified_in_current_environment": null,
+      "metadata": [],
+      "code_references_counts": []
+    },
+    {
+      "id": 51,
+      "name": "placebo_unflushed_exit_1795940562",
+      "type": "MULTIVARIATE",
+      "default_enabled": true,
+      "initial_value": "control",
+      "created_date": "2026-11-29T08:22:43.881259Z",
+      "description": null,
+      "tags": [],
+      "multivariate_options": [
+        {
+          "id": 18,
+          "uuid": "0f34fcdc-facc-4e4f-af89-3d7b50f7cd72",
+          "type": "unicode",
+          "integer_value": null,
+          "string_value": "variant_b",
+          "boolean_value": null,
+          "default_percentage_allocation": 50.0,
+          "key": "variant_b",
+          "feature": 51
+        }
+      ],
+      "is_archived": false,
+      "owners": [
+        {
+          "id": 1,
+          "email": "admin@flagspec.local",
+          "first_name": "FlagSpec",
+          "last_name": "Admin",
+          "last_login": "2026-11-29T05:41:11.754828Z",
+          "uuid": "51f2df78-34e9-43ad-b152-9e90e477fbcb"
+        }
+      ],
+      "group_owners": [],
+      "uuid": "912468a5-7b78-42a2-8204-dbd3c831a8d1",
+      "project": 1,
+      "environment_feature_state": null,
+      "segment_feature_state": null,
+      "num_segment_overrides": 0,
+      "num_identity_overrides": null,
+      "is_num_identity_overrides_complete": true,
+      "is_server_key_only": false,
+      "last_modified_in_any_environment": null,
+      "last_modified_in_current_environment": null,
+      "metadata": [],
+      "code_references_counts": []
+    },
+    {
+      "id": 52,
+      "name": "placebo_canary_aa_1795941367",
+      "type": "MULTIVARIATE",
+      "default_enabled": true,
+      "initial_value": "control",
+      "created_date": "2026-11-29T08:36:11.983990Z",
+      "description": null,
+      "tags": [],
+      "multivariate_options": [
+        {
+          "id": 19,
+          "uuid": "2e39794a-7739-4b6c-8a65-633fc10fa88f",
+          "type": "unicode",
+          "integer_value": null,
+          "string_value": "variant_b",
+          "boolean_value": null,
+          "default_percentage_allocation": 50.0,
+          "key": "variant_b",
+          "feature": 52
+        }
+      ],
+      "is_archived": false,
+      "owners": [
+        {
+          "id": 1,
+          "email": "admin@flagspec.local",
+          "first_name": "FlagSpec",
+          "last_name": "Admin",
+          "last_login": "2026-11-29T05:41:11.754828Z",
+          "uuid": "51f2df78-34e9-43ad-b152-9e90e477fbcb"
+        }
+      ],
+      "group_owners": [],
+      "uuid": "3529f904-ce01-40e4-9d24-4e11a9bff992",
+      "project": 1,
+      "environment_feature_state": null,
+      "segment_feature_state": null,
+      "num_segment_overrides": 0,
+      "num_identity_overrides": null,
+      "is_num_identity_overrides_complete": true,
+      "is_server_key_only": false,
+      "last_modified_in_any_environment": null,
+      "last_modified_in_current_environment": null,
+      "metadata": [],
+      "code_references_counts": []
+    }
+  ],
+  "metrics": [
+    {
+      "id": 1,
+      "name": "Metric placebo_prove_fs002_broken_1795931026",
+      "description": "",
+      "aggregation": "occurrence",
+      "direction": "up",
+      "definition": {
+        "event": "placebo_prove_fs002_broken_1795931026_converted",
+        "version": 1
+      },
+      "experiments": [
+        {
+          "id": 1,
+          "name": "Placebo: prove_fs002_broken (1795931026)",
+          "status": "running"
+        }
+      ],
+      "created_at": "2026-11-29T05:43:50.176163Z",
+      "updated_at": "2026-11-29T05:43:50.176198Z"
+    },
+    {
+      "id": 2,
+      "name": "Metric placebo_prove_fs002_fixed_1795931049",
+      "description": "",
+      "aggregation": "occurrence",
+      "direction": "up",
+      "definition": {
+        "event": "placebo_prove_fs002_fixed_1795931049_converted",
+        "version": 1
+      },
+      "experiments": [
+        {
+          "id": 2,
+          "name": "Placebo: prove_fs002_fixed (1795931049)",
+          "status": "running"
+        }
+      ],
+      "created_at": "2026-11-29T05:44:09.509973Z",
+      "updated_at": "2026-11-29T05:44:09.509988Z"
+    },
+    {
+      "id": 3,
+      "name": "Metric placebo_prove_fs002_broken_1795931138",
+      "description": "",
+      "aggregation": "occurrence",
+      "direction": "up",
+      "definition": {
+        "event": "placebo_prove_fs002_broken_1795931138_converted",
+        "version": 1
+      },
+      "experiments": [
+        {
+          "id": 3,
+          "name": "Placebo: prove_fs002_broken (1795931138)",
+          "status": "running"
+        }
+      ],
+      "created_at": "2026-11-29T05:45:47.772048Z",
+      "updated_at": "2026-11-29T05:45:47.772159Z"
+    },
+    {
+      "id": 4,
+      "name": "Metric placebo_prove_fs002_fixed_1795931218",
+      "description": "",
+      "aggregation": "occurrence",
+      "direction": "up",
+      "definition": {
+        "event": "placebo_prove_fs002_fixed_1795931218_converted",
+        "version": 1
+      },
+      "experiments": [
+        {
+          "id": 4,
+          "name": "Placebo: prove_fs002_fixed (1795931218)",
+          "status": "running"
+        }
+      ],
+      "created_at": "2026-11-29T05:47:02.617335Z",
+      "updated_at": "2026-11-29T05:47:02.618602Z"
+    },
+    {
+      "id": 5,
+      "name": "Metric placebo_prove_fs002_broken_1795931990",
+      "description": "",
+      "aggregation": "occurrence",
+      "direction": "up",
+      "definition": {
+        "event": "placebo_prove_fs002_broken_1795931990_converted",
+        "version": 1
+      },
+      "experiments": [
+        {
+          "id": 5,
+          "name": "Placebo: prove_fs002_broken (1795931990)",
+          "status": "running"
+        }
+      ],
+      "created_at": "2026-11-29T05:59:55.737518Z",
+      "updated_at": "2026-11-29T05:59:55.737543Z"
+    },
+    {
+      "id": 6,
+      "name": "Metric placebo_prove_fs002_fixed_1795932010",
+      "description": "",
+      "aggregation": "occurrence",
+      "direction": "up",
+      "definition": {
+        "event": "placebo_prove_fs002_fixed_1795932010_converted",
+        "version": 1
+      },
+      "experiments": [
+        {
+          "id": 6,
+          "name": "Placebo: prove_fs002_fixed (1795932010)",
+          "status": "running"
+        }
+      ],
+      "created_at": "2026-11-29T06:00:11.144167Z",
+      "updated_at": "2026-11-29T06:00:11.144210Z"
+    },
+    {
+      "id": 7,
+      "name": "Metric placebo_prove_fs002_broken_1795932115",
+      "description": "",
+      "aggregation": "occurrence",
+      "direction": "up",
+      "definition": {
+        "event": "placebo_prove_fs002_broken_1795932115_converted",
+        "version": 1
+      },
+      "experiments": [
+        {
+          "id": 7,
+          "name": "Placebo: prove_fs002_broken (1795932115)",
+          "status": "running"
+        }
+      ],
+      "created_at": "2026-11-29T06:01:56.636978Z",
+      "updated_at": "2026-11-29T06:01:56.637011Z"
+    },
+    {
+      "id": 8,
+      "name": "Metric placebo_prove_fs002_fixed_1795932128",
+      "description": "",
+      "aggregation": "occurrence",
+      "direction": "up",
+      "definition": {
+        "event": "placebo_prove_fs002_fixed_1795932128_converted",
+        "version": 1
+      },
+      "experiments": [
+        {
+          "id": 8,
+          "name": "Placebo: prove_fs002_fixed (1795932128)",
+          "status": "running"
+        }
+      ],
+      "created_at": "2026-11-29T06:02:08.884219Z",
+      "updated_at": "2026-11-29T06:02:08.884232Z"
+    },
+    {
+      "id": 9,
+      "name": "Metric placebo_prove_fs002_broken_1795932189",
+      "description": "",
+      "aggregation": "occurrence",
+      "direction": "up",
+      "definition": {
+        "event": "placebo_prove_fs002_broken_1795932189_converted",
+        "version": 1
+      },
+      "experiments": [
+        {
+          "id": 9,
+          "name": "Placebo: prove_fs002_broken (1795932189)",
+          "status": "running"
+        }
+      ],
+      "created_at": "2026-11-29T06:03:10.624779Z",
+      "updated_at": "2026-11-29T06:03:10.624796Z"
+    },
+    {
+      "id": 10,
+      "name": "Metric placebo_prove_fs002_fixed_1795932209",
+      "description": "",
+      "aggregation": "occurrence",
+      "direction": "up",
+      "definition": {
+        "event": "placebo_prove_fs002_fixed_1795932209_converted",
+        "version": 1
+      },
+      "experiments": [
+        {
+          "id": 10,
+          "name": "Placebo: prove_fs002_fixed (1795932209)",
+          "status": "running"
+        }
+      ],
+      "created_at": "2026-11-29T06:03:32.605563Z",
+      "updated_at": "2026-11-29T06:03:32.605580Z"
+    },
+    {
+      "id": 11,
+      "name": "Metric placebo_prove_fs002_broken_1795932402",
+      "description": "",
+      "aggregation": "occurrence",
+      "direction": "up",
+      "definition": {
+        "event": "placebo_prove_fs002_broken_1795932402_converted",
+        "version": 1
+      },
+      "experiments": [
+        {
+          "id": 11,
+          "name": "Placebo: prove_fs002_broken (1795932402)",
+          "status": "running"
+        }
+      ],
+      "created_at": "2026-11-29T06:06:44.189778Z",
+      "updated_at": "2026-11-29T06:06:44.189805Z"
+    },
+    {
+      "id": 12,
+      "name": "Metric placebo_prove_fs002_fixed_1795932438",
+      "description": "",
+      "aggregation": "occurrence",
+      "direction": "up",
+      "definition": {
+        "event": "placebo_prove_fs002_fixed_1795932438_converted",
+        "version": 1
+      },
+      "experiments": [
+        {
+          "id": 12,
+          "name": "Placebo: prove_fs002_fixed (1795932438)",
+          "status": "running"
+        }
+      ],
+      "created_at": "2026-11-29T06:07:18.920838Z",
+      "updated_at": "2026-11-29T06:07:18.920855Z"
+    },
+    {
+      "id": 13,
+      "name": "Metric placebo_prove_fs002_broken_1795932515",
+      "description": "",
+      "aggregation": "occurrence",
+      "direction": "up",
+      "definition": {
+        "event": "placebo_prove_fs002_broken_1795932515_converted",
+        "version": 1
+      },
+      "experiments": [
+        {
+          "id": 13,
+          "name": "Placebo: prove_fs002_broken (1795932515)",
+          "status": "running"
+        }
+      ],
+      "created_at": "2026-11-29T06:08:36.035351Z",
+      "updated_at": "2026-11-29T06:08:36.035388Z"
+    },
+    {
+      "id": 14,
+      "name": "Metric placebo_prove_fs002_fixed_1795932543",
+      "description": "",
+      "aggregation": "occurrence",
+      "direction": "up",
+      "definition": {
+        "event": "placebo_prove_fs002_fixed_1795932543_converted",
+        "version": 1
+      },
+      "experiments": [
+        {
+          "id": 14,
+          "name": "Placebo: prove_fs002_fixed (1795932543)",
+          "status": "running"
+        }
+      ],
+      "created_at": "2026-11-29T06:09:03.732766Z",
+      "updated_at": "2026-11-29T06:09:03.732779Z"
+    },
+    {
+      "id": 15,
+      "name": "Metric placebo_aa_baseline_1795940182",
+      "description": "",
+      "aggregation": "occurrence",
+      "direction": "up",
+      "definition": {
+        "event": "placebo_aa_baseline_1795940182_converted",
+        "version": 1
+      },
+      "experiments": [
+        {
+          "id": 15,
+          "name": "Placebo: aa_baseline (1795940182)",
+          "status": "running"
+        }
+      ],
+      "created_at": "2026-11-29T08:16:29.788950Z",
+      "updated_at": "2026-11-29T08:16:29.789044Z"
+    },
+    {
+      "id": 16,
+      "name": "Metric placebo_crash_on_b_1795940322",
+      "description": "",
+      "aggregation": "occurrence",
+      "direction": "up",
+      "definition": {
+        "event": "placebo_crash_on_b_1795940322_converted",
+        "version": 1
+      },
+      "experiments": [
+        {
+          "id": 16,
+          "name": "Placebo: crash_on_b (1795940322)",
+          "status": "running"
+        }
+      ],
+      "created_at": "2026-11-29T08:18:44.844838Z",
+      "updated_at": "2026-11-29T08:18:44.844850Z"
+    },
+    {
+      "id": 17,
+      "name": "Metric placebo_identity_churn_bot_skew_1795940456",
+      "description": "",
+      "aggregation": "occurrence",
+      "direction": "up",
+      "definition": {
+        "event": "placebo_identity_churn_bot_skew_1795940456_converted",
+        "version": 1
+      },
+      "experiments": [
+        {
+          "id": 17,
+          "name": "Placebo: identity_churn_bot_skew (1795940456)",
+          "status": "running"
+        }
+      ],
+      "created_at": "2026-11-29T08:20:58.854611Z",
+      "updated_at": "2026-11-29T08:20:58.854747Z"
+    },
+    {
+      "id": 18,
+      "name": "Metric placebo_unflushed_exit_1795940562",
+      "description": "",
+      "aggregation": "occurrence",
+      "direction": "up",
+      "definition": {
+        "event": "placebo_unflushed_exit_1795940562_converted",
+        "version": 1
+      },
+      "experiments": [
+        {
+          "id": 18,
+          "name": "Placebo: unflushed_exit (1795940562)",
+          "status": "running"
+        }
+      ],
+      "created_at": "2026-11-29T08:22:45.143354Z",
+      "updated_at": "2026-11-29T08:22:45.143375Z"
+    },
+    {
+      "id": 19,
+      "name": "Metric placebo_canary_aa_1795941367",
+      "description": "",
+      "aggregation": "occurrence",
+      "direction": "up",
+      "definition": {
+        "event": "placebo_canary_aa_1795941367_converted",
+        "version": 1
+      },
+      "experiments": [
+        {
+          "id": 19,
+          "name": "Placebo: canary_aa (1795941367)",
+          "status": "running"
+        }
+      ],
+      "created_at": "2026-11-29T08:36:13.696406Z",
+      "updated_at": "2026-11-29T08:36:13.696478Z"
+    }
+  ],
+  "experiments": [
+    {
+      "id": 19,
+      "feature": {
+        "id": 52,
+        "name": "placebo_canary_aa_1795941367",
+        "type": "MULTIVARIATE",
+        "initial_value": "control",
+        "multivariate_options": [
+          {
+            "id": 19,
+            "uuid": "2e39794a-7739-4b6c-8a65-633fc10fa88f",
+            "type": "unicode",
+            "integer_value": null,
+            "string_value": "variant_b",
+            "boolean_value": null,
+            "default_percentage_allocation": 0.0,
+            "key": "variant_b"
+          }
+        ]
+      },
+      "name": "Placebo: canary_aa (1795941367)",
+      "hypothesis": "Jepsen verification under fault=none",
+      "status": "running",
+      "metrics": [
+        {
+          "id": 19,
+          "metric": 19,
+          "metric_name": "Metric placebo_canary_aa_1795941367",
+          "aggregation": "occurrence",
+          "direction": "up",
+          "expected_direction": "increase",
+          "created_at": "2026-11-29T08:36:14.073534Z"
+        }
+      ],
+      "created_at": "2026-11-29T08:36:14.055545Z",
+      "updated_at": "2026-11-29T08:36:16.213156Z",
+      "started_at": "2026-11-29T08:36:16.176045Z",
+      "ended_at": null,
+      "rollout_decision": null,
+      "rollout_variant": null
+    },
+    {
+      "id": 18,
+      "feature": {
+        "id": 51,
+        "name": "placebo_unflushed_exit_1795940562",
+        "type": "MULTIVARIATE",
+        "initial_value": "control",
+        "multivariate_options": [
+          {
+            "id": 18,
+            "uuid": "0f34fcdc-facc-4e4f-af89-3d7b50f7cd72",
+            "type": "unicode",
+            "integer_value": null,
+            "string_value": "variant_b",
+            "boolean_value": null,
+            "default_percentage_allocation": 0.0,
+            "key": "variant_b"
+          }
+        ]
+      },
+      "name": "Placebo: unflushed_exit (1795940562)",
+      "hypothesis": "Jepsen verification under fault=flush_drop",
+      "status": "running",
+      "metrics": [
+        {
+          "id": 18,
+          "metric": 18,
+          "metric_name": "Metric placebo_unflushed_exit_1795940562",
+          "aggregation": "occurrence",
+          "direction": "up",
+          "expected_direction": "increase",
+          "created_at": "2026-11-29T08:22:45.409116Z"
+        }
+      ],
+      "created_at": "2026-11-29T08:22:45.391466Z",
+      "updated_at": "2026-11-29T08:22:46.835487Z",
+      "started_at": "2026-11-29T08:22:46.801294Z",
+      "ended_at": null,
+      "rollout_decision": null,
+      "rollout_variant": null
+    },
+    {
+      "id": 17,
+      "feature": {
+        "id": 50,
+        "name": "placebo_identity_churn_bot_skew_1795940456",
+        "type": "MULTIVARIATE",
+        "initial_value": "control",
+        "multivariate_options": [
+          {
+            "id": 17,
+            "uuid": "b38644c4-953d-44c2-8c32-cc3385437d29",
+            "type": "unicode",
+            "integer_value": null,
+            "string_value": "variant_b",
+            "boolean_value": null,
+            "default_percentage_allocation": 0.0,
+            "key": "variant_b"
+          }
+        ]
+      },
+      "name": "Placebo: identity_churn_bot_skew (1795940456)",
+      "hypothesis": "Jepsen verification under fault=identity_churn",
+      "status": "running",
+      "metrics": [
+        {
+          "id": 17,
+          "metric": 17,
+          "metric_name": "Metric placebo_identity_churn_bot_skew_1795940456",
+          "aggregation": "occurrence",
+          "direction": "up",
+          "expected_direction": "increase",
+          "created_at": "2026-11-29T08:20:59.146538Z"
+        }
+      ],
+      "created_at": "2026-11-29T08:20:59.139507Z",
+      "updated_at": "2026-11-29T08:21:00.878243Z",
+      "started_at": "2026-11-29T08:21:00.850982Z",
+      "ended_at": null,
+      "rollout_decision": null,
+      "rollout_variant": null
+    },
+    {
+      "id": 16,
+      "feature": {
+        "id": 49,
+        "name": "placebo_crash_on_b_1795940322",
+        "type": "MULTIVARIATE",
+        "initial_value": "control",
+        "multivariate_options": [
+          {
+            "id": 16,
+            "uuid": "809a20c6-4865-452e-849d-b532f7eb88dc",
+            "type": "unicode",
+            "integer_value": null,
+            "string_value": "variant_b",
+            "boolean_value": null,
+            "default_percentage_allocation": 0.0,
+            "key": "variant_b"
+          }
+        ]
+      },
+      "name": "Placebo: crash_on_b (1795940322)",
+      "hypothesis": "Jepsen verification under fault=crash_on_b",
+      "status": "running",
+      "metrics": [
+        {
+          "id": 16,
+          "metric": 16,
+          "metric_name": "Metric placebo_crash_on_b_1795940322",
+          "aggregation": "occurrence",
+          "direction": "up",
+          "expected_direction": "increase",
+          "created_at": "2026-11-29T08:18:45.153338Z"
+        }
+      ],
+      "created_at": "2026-11-29T08:18:45.133469Z",
+      "updated_at": "2026-11-29T08:18:46.145314Z",
+      "started_at": "2026-11-29T08:18:46.129403Z",
+      "ended_at": null,
+      "rollout_decision": null,
+      "rollout_variant": null
+    },
+    {
+      "id": 15,
+      "feature": {
+        "id": 48,
+        "name": "placebo_aa_baseline_1795940182",
+        "type": "MULTIVARIATE",
+        "initial_value": "control",
+        "multivariate_options": [
+          {
+            "id": 15,
+            "uuid": "2163ec11-c826-49fc-8240-3f2014a7fbae",
+            "type": "unicode",
+            "integer_value": null,
+            "string_value": "variant_b",
+            "boolean_value": null,
+            "default_percentage_allocation": 0.0,
+            "key": "variant_b"
+          }
+        ]
+      },
+      "name": "Placebo: aa_baseline (1795940182)",
+      "hypothesis": "Jepsen verification under fault=none",
+      "status": "running",
+      "metrics": [
+        {
+          "id": 15,
+          "metric": 15,
+          "metric_name": "Metric placebo_aa_baseline_1795940182",
+          "aggregation": "occurrence",
+          "direction": "up",
+          "expected_direction": "increase",
+          "created_at": "2026-11-29T08:16:31.250322Z"
+        }
+      ],
+      "created_at": "2026-11-29T08:16:31.214627Z",
+      "updated_at": "2026-11-29T08:16:34.754484Z",
+      "started_at": "2026-11-29T08:16:34.698860Z",
+      "ended_at": null,
+      "rollout_decision": null,
+      "rollout_variant": null
+    },
+    {
+      "id": 14,
+      "feature": {
+        "id": 47,
+        "name": "placebo_prove_fs002_fixed_1795932543",
+        "type": "MULTIVARIATE",
+        "initial_value": "control",
+        "multivariate_options": [
+          {
+            "id": 14,
+            "uuid": "a547827a-45ae-414a-ada3-edb00deabdb9",
+            "type": "unicode",
+            "integer_value": null,
+            "string_value": "variant_b",
+            "boolean_value": null,
+            "default_percentage_allocation": 0.0,
+            "key": "variant_b"
+          }
+        ]
+      },
+      "name": "Placebo: prove_fs002_fixed (1795932543)",
+      "hypothesis": "Jepsen verification under fault=none",
+      "status": "running",
+      "metrics": [
+        {
+          "id": 14,
+          "metric": 14,
+          "metric_name": "Metric placebo_prove_fs002_fixed_1795932543",
+          "aggregation": "occurrence",
+          "direction": "up",
+          "expected_direction": "increase",
+          "created_at": "2026-11-29T06:09:03.821679Z"
+        }
+      ],
+      "created_at": "2026-11-29T06:09:03.819037Z",
+      "updated_at": "2026-11-29T06:09:04.119521Z",
+      "started_at": "2026-11-29T06:09:04.114410Z",
+      "ended_at": null,
+      "rollout_decision": null,
+      "rollout_variant": null
+    },
+    {
+      "id": 13,
+      "feature": {
+        "id": 46,
+        "name": "placebo_prove_fs002_broken_1795932515",
+        "type": "MULTIVARIATE",
+        "initial_value": "control",
+        "multivariate_options": [
+          {
+            "id": 13,
+            "uuid": "4429ec57-4eda-4780-861b-6179810b3944",
+            "type": "unicode",
+            "integer_value": null,
+            "string_value": "variant_b",
+            "boolean_value": null,
+            "default_percentage_allocation": 0.0,
+            "key": "variant_b"
+          }
+        ]
+      },
+      "name": "Placebo: prove_fs002_broken (1795932515)",
+      "hypothesis": "Jepsen verification under fault=FS002_id_mismatch",
+      "status": "running",
+      "metrics": [
+        {
+          "id": 13,
+          "metric": 13,
+          "metric_name": "Metric placebo_prove_fs002_broken_1795932515",
+          "aggregation": "occurrence",
+          "direction": "up",
+          "expected_direction": "increase",
+          "created_at": "2026-11-29T06:08:36.121260Z"
+        }
+      ],
+      "created_at": "2026-11-29T06:08:36.118989Z",
+      "updated_at": "2026-11-29T06:08:36.503858Z",
+      "started_at": "2026-11-29T06:08:36.495905Z",
+      "ended_at": null,
+      "rollout_decision": null,
+      "rollout_variant": null
+    },
+    {
+      "id": 12,
+      "feature": {
+        "id": 45,
+        "name": "placebo_prove_fs002_fixed_1795932438",
+        "type": "MULTIVARIATE",
+        "initial_value": "control",
+        "multivariate_options": [
+          {
+            "id": 12,
+            "uuid": "159e8d39-7bb8-446f-9336-7dbd44d04f78",
+            "type": "unicode",
+            "integer_value": null,
+            "string_value": "variant_b",
+            "boolean_value": null,
+            "default_percentage_allocation": 0.0,
+            "key": "variant_b"
+          }
+        ]
+      },
+      "name": "Placebo: prove_fs002_fixed (1795932438)",
+      "hypothesis": "Jepsen verification under fault=none",
+      "status": "running",
+      "metrics": [
+        {
+          "id": 12,
+          "metric": 12,
+          "metric_name": "Metric placebo_prove_fs002_fixed_1795932438",
+          "aggregation": "occurrence",
+          "direction": "up",
+          "expected_direction": "increase",
+          "created_at": "2026-11-29T06:07:19.044623Z"
+        }
+      ],
+      "created_at": "2026-11-29T06:07:19.043069Z",
+      "updated_at": "2026-11-29T06:07:19.346002Z",
+      "started_at": "2026-11-29T06:07:19.343861Z",
+      "ended_at": null,
+      "rollout_decision": null,
+      "rollout_variant": null
+    },
+    {
+      "id": 11,
+      "feature": {
+        "id": 44,
+        "name": "placebo_prove_fs002_broken_1795932402",
+        "type": "MULTIVARIATE",
+        "initial_value": "control",
+        "multivariate_options": [
+          {
+            "id": 11,
+            "uuid": "e7dd3e52-5dc3-40a9-b088-311beed49447",
+            "type": "unicode",
+            "integer_value": null,
+            "string_value": "variant_b",
+            "boolean_value": null,
+            "default_percentage_allocation": 0.0,
+            "key": "variant_b"
+          }
+        ]
+      },
+      "name": "Placebo: prove_fs002_broken (1795932402)",
+      "hypothesis": "Jepsen verification under fault=FS002_id_mismatch",
+      "status": "running",
+      "metrics": [
+        {
+          "id": 11,
+          "metric": 11,
+          "metric_name": "Metric placebo_prove_fs002_broken_1795932402",
+          "aggregation": "occurrence",
+          "direction": "up",
+          "expected_direction": "increase",
+          "created_at": "2026-11-29T06:06:44.442100Z"
+        }
+      ],
+      "created_at": "2026-11-29T06:06:44.434560Z",
+      "updated_at": "2026-11-29T06:06:45.003666Z",
+      "started_at": "2026-11-29T06:06:44.997867Z",
+      "ended_at": null,
+      "rollout_decision": null,
+      "rollout_variant": null
+    },
+    {
+      "id": 10,
+      "feature": {
+        "id": 43,
+        "name": "placebo_prove_fs002_fixed_1795932209",
+        "type": "MULTIVARIATE",
+        "initial_value": "control",
+        "multivariate_options": [
+          {
+            "id": 10,
+            "uuid": "af61f895-3859-4842-9171-318703eeea16",
+            "type": "unicode",
+            "integer_value": null,
+            "string_value": "variant_b",
+            "boolean_value": null,
+            "default_percentage_allocation": 0.0,
+            "key": "variant_b"
+          }
+        ]
+      },
+      "name": "Placebo: prove_fs002_fixed (1795932209)",
+      "hypothesis": "Jepsen verification under fault=none",
+      "status": "running",
+      "metrics": [
+        {
+          "id": 10,
+          "metric": 10,
+          "metric_name": "Metric placebo_prove_fs002_fixed_1795932209",
+          "aggregation": "occurrence",
+          "direction": "up",
+          "expected_direction": "increase",
+          "created_at": "2026-11-29T06:03:33.752654Z"
+        }
+      ],
+      "created_at": "2026-11-29T06:03:33.749623Z",
+      "updated_at": "2026-11-29T06:03:36.009105Z",
+      "started_at": "2026-11-29T06:03:36.002078Z",
+      "ended_at": null,
+      "rollout_decision": null,
+      "rollout_variant": null
+    },
+    {
+      "id": 9,
+      "feature": {
+        "id": 42,
+        "name": "placebo_prove_fs002_broken_1795932189",
+        "type": "MULTIVARIATE",
+        "initial_value": "control",
+        "multivariate_options": [
+          {
+            "id": 9,
+            "uuid": "d8ae95ce-a449-4159-b629-90ee3c540a87",
+            "type": "unicode",
+            "integer_value": null,
+            "string_value": "variant_b",
+            "boolean_value": null,
+            "default_percentage_allocation": 0.0,
+            "key": "variant_b"
+          }
+        ]
+      },
+      "name": "Placebo: prove_fs002_broken (1795932189)",
+      "hypothesis": "Jepsen verification under fault=FS002_id_mismatch",
+      "status": "running",
+      "metrics": [
+        {
+          "id": 9,
+          "metric": 9,
+          "metric_name": "Metric placebo_prove_fs002_broken_1795932189",
+          "aggregation": "occurrence",
+          "direction": "up",
+          "expected_direction": "increase",
+          "created_at": "2026-11-29T06:03:10.733790Z"
+        }
+      ],
+      "created_at": "2026-11-29T06:03:10.730748Z",
+      "updated_at": "2026-11-29T06:03:11.000175Z",
+      "started_at": "2026-11-29T06:03:10.996932Z",
+      "ended_at": null,
+      "rollout_decision": null,
+      "rollout_variant": null
+    },
+    {
+      "id": 8,
+      "feature": {
+        "id": 41,
+        "name": "placebo_prove_fs002_fixed_1795932128",
+        "type": "MULTIVARIATE",
+        "initial_value": "control",
+        "multivariate_options": [
+          {
+            "id": 8,
+            "uuid": "97970668-2af6-4158-bfa7-3772388d12cf",
+            "type": "unicode",
+            "integer_value": null,
+            "string_value": "variant_b",
+            "boolean_value": null,
+            "default_percentage_allocation": 0.0,
+            "key": "variant_b"
+          }
+        ]
+      },
+      "name": "Placebo: prove_fs002_fixed (1795932128)",
+      "hypothesis": "Jepsen verification under fault=none",
+      "status": "running",
+      "metrics": [
+        {
+          "id": 8,
+          "metric": 8,
+          "metric_name": "Metric placebo_prove_fs002_fixed_1795932128",
+          "aggregation": "occurrence",
+          "direction": "up",
+          "expected_direction": "increase",
+          "created_at": "2026-11-29T06:02:09.252744Z"
+        }
+      ],
+      "created_at": "2026-11-29T06:02:09.247928Z",
+      "updated_at": "2026-11-29T06:02:09.495877Z",
+      "started_at": "2026-11-29T06:02:09.493047Z",
+      "ended_at": null,
+      "rollout_decision": null,
+      "rollout_variant": null
+    },
+    {
+      "id": 7,
+      "feature": {
+        "id": 40,
+        "name": "placebo_prove_fs002_broken_1795932115",
+        "type": "MULTIVARIATE",
+        "initial_value": "control",
+        "multivariate_options": [
+          {
+            "id": 7,
+            "uuid": "e2ea1c60-c8ce-44ab-8b86-4bdf3f6abc00",
+            "type": "unicode",
+            "integer_value": null,
+            "string_value": "variant_b",
+            "boolean_value": null,
+            "default_percentage_allocation": 0.0,
+            "key": "variant_b"
+          }
+        ]
+      },
+      "name": "Placebo: prove_fs002_broken (1795932115)",
+      "hypothesis": "Jepsen verification under fault=FS002_id_mismatch",
+      "status": "running",
+      "metrics": [
+        {
+          "id": 7,
+          "metric": 7,
+          "metric_name": "Metric placebo_prove_fs002_broken_1795932115",
+          "aggregation": "occurrence",
+          "direction": "up",
+          "expected_direction": "increase",
+          "created_at": "2026-11-29T06:01:56.715084Z"
+        }
+      ],
+      "created_at": "2026-11-29T06:01:56.713361Z",
+      "updated_at": "2026-11-29T06:01:56.977533Z",
+      "started_at": "2026-11-29T06:01:56.973675Z",
+      "ended_at": null,
+      "rollout_decision": null,
+      "rollout_variant": null
+    },
+    {
+      "id": 6,
+      "feature": {
+        "id": 39,
+        "name": "placebo_prove_fs002_fixed_1795932010",
+        "type": "MULTIVARIATE",
+        "initial_value": "control",
+        "multivariate_options": [
+          {
+            "id": 6,
+            "uuid": "620ae81f-d77b-4822-ac5a-aee9cbd640be",
+            "type": "unicode",
+            "integer_value": null,
+            "string_value": "variant_b",
+            "boolean_value": null,
+            "default_percentage_allocation": 0.0,
+            "key": "variant_b"
+          }
+        ]
+      },
+      "name": "Placebo: prove_fs002_fixed (1795932010)",
+      "hypothesis": "Jepsen verification under fault=none",
+      "status": "running",
+      "metrics": [
+        {
+          "id": 6,
+          "metric": 6,
+          "metric_name": "Metric placebo_prove_fs002_fixed_1795932010",
+          "aggregation": "occurrence",
+          "direction": "up",
+          "expected_direction": "increase",
+          "created_at": "2026-11-29T06:00:11.244277Z"
+        }
+      ],
+      "created_at": "2026-11-29T06:00:11.242020Z",
+      "updated_at": "2026-11-29T06:00:11.597095Z",
+      "started_at": "2026-11-29T06:00:11.590679Z",
+      "ended_at": null,
+      "rollout_decision": null,
+      "rollout_variant": null
+    },
+    {
+      "id": 5,
+      "feature": {
+        "id": 38,
+        "name": "placebo_prove_fs002_broken_1795931990",
+        "type": "MULTIVARIATE",
+        "initial_value": "control",
+        "multivariate_options": [
+          {
+            "id": 5,
+            "uuid": "976b9615-4531-45b0-8d1d-b56070907f09",
+            "type": "unicode",
+            "integer_value": null,
+            "string_value": "variant_b",
+            "boolean_value": null,
+            "default_percentage_allocation": 0.0,
+            "key": "variant_b"
+          }
+        ]
+      },
+      "name": "Placebo: prove_fs002_broken (1795931990)",
+      "hypothesis": "Jepsen verification under fault=FS002_id_mismatch",
+      "status": "running",
+      "metrics": [
+        {
+          "id": 5,
+          "metric": 5,
+          "metric_name": "Metric placebo_prove_fs002_broken_1795931990",
+          "aggregation": "occurrence",
+          "direction": "up",
+          "expected_direction": "increase",
+          "created_at": "2026-11-29T05:59:56.183695Z"
+        }
+      ],
+      "created_at": "2026-11-29T05:59:56.181788Z",
+      "updated_at": "2026-11-29T05:59:58.271616Z",
+      "started_at": "2026-11-29T05:59:58.266374Z",
+      "ended_at": null,
+      "rollout_decision": null,
+      "rollout_variant": null
+    },
+    {
+      "id": 4,
+      "feature": {
+        "id": 37,
+        "name": "placebo_prove_fs002_fixed_1795931218",
+        "type": "MULTIVARIATE",
+        "initial_value": "control",
+        "multivariate_options": [
+          {
+            "id": 4,
+            "uuid": "f738ebd5-6470-45fa-9716-3a95692e01b2",
+            "type": "unicode",
+            "integer_value": null,
+            "string_value": "variant_b",
+            "boolean_value": null,
+            "default_percentage_allocation": 0.0,
+            "key": "variant_b"
+          }
+        ]
+      },
+      "name": "Placebo: prove_fs002_fixed (1795931218)",
+      "hypothesis": "Jepsen verification under fault=none",
+      "status": "running",
+      "metrics": [
+        {
+          "id": 4,
+          "metric": 4,
+          "metric_name": "Metric placebo_prove_fs002_fixed_1795931218",
+          "aggregation": "occurrence",
+          "direction": "up",
+          "expected_direction": "increase",
+          "created_at": "2026-11-29T05:47:03.459105Z"
+        }
+      ],
+      "created_at": "2026-11-29T05:47:03.436817Z",
+      "updated_at": "2026-11-29T05:47:05.236234Z",
+      "started_at": "2026-11-29T05:47:05.213033Z",
+      "ended_at": null,
+      "rollout_decision": null,
+      "rollout_variant": null
+    },
+    {
+      "id": 3,
+      "feature": {
+        "id": 36,
+        "name": "placebo_prove_fs002_broken_1795931138",
+        "type": "MULTIVARIATE",
+        "initial_value": "control",
+        "multivariate_options": [
+          {
+            "id": 3,
+            "uuid": "dc9eaba8-2426-4527-9244-3c954b1700a1",
+            "type": "unicode",
+            "integer_value": null,
+            "string_value": "variant_b",
+            "boolean_value": null,
+            "default_percentage_allocation": 0.0,
+            "key": "variant_b"
+          }
+        ]
+      },
+      "name": "Placebo: prove_fs002_broken (1795931138)",
+      "hypothesis": "Jepsen verification under fault=FS002_id_mismatch",
+      "status": "running",
+      "metrics": [
+        {
+          "id": 3,
+          "metric": 3,
+          "metric_name": "Metric placebo_prove_fs002_broken_1795931138",
+          "aggregation": "occurrence",
+          "direction": "up",
+          "expected_direction": "increase",
+          "created_at": "2026-11-29T05:45:48.843352Z"
+        }
+      ],
+      "created_at": "2026-11-29T05:45:48.822845Z",
+      "updated_at": "2026-11-29T05:45:53.421023Z",
+      "started_at": "2026-11-29T05:45:53.370935Z",
+      "ended_at": null,
+      "rollout_decision": null,
+      "rollout_variant": null
+    },
+    {
+      "id": 2,
+      "feature": {
+        "id": 35,
+        "name": "placebo_prove_fs002_fixed_1795931049",
+        "type": "MULTIVARIATE",
+        "initial_value": "control",
+        "multivariate_options": [
+          {
+            "id": 2,
+            "uuid": "195f67c6-08c4-4122-8818-c14b9b717ef7",
+            "type": "unicode",
+            "integer_value": null,
+            "string_value": "variant_b",
+            "boolean_value": null,
+            "default_percentage_allocation": 0.0,
+            "key": "variant_b"
+          }
+        ]
+      },
+      "name": "Placebo: prove_fs002_fixed (1795931049)",
+      "hypothesis": "Jepsen verification under fault=none",
+      "status": "running",
+      "metrics": [
+        {
+          "id": 2,
+          "metric": 2,
+          "metric_name": "Metric placebo_prove_fs002_fixed_1795931049",
+          "aggregation": "occurrence",
+          "direction": "up",
+          "expected_direction": "increase",
+          "created_at": "2026-11-29T05:44:09.602723Z"
+        }
+      ],
+      "created_at": "2026-11-29T05:44:09.601499Z",
+      "updated_at": "2026-11-29T05:44:09.820869Z",
+      "started_at": "2026-11-29T05:44:09.819032Z",
+      "ended_at": null,
+      "rollout_decision": null,
+      "rollout_variant": null
+    },
+    {
+      "id": 1,
+      "feature": {
+        "id": 34,
+        "name": "placebo_prove_fs002_broken_1795931026",
+        "type": "MULTIVARIATE",
+        "initial_value": "control",
+        "multivariate_options": [
+          {
+            "id": 1,
+            "uuid": "7c98a5ad-bcc4-4734-b9d1-96ba0f55d62c",
+            "type": "unicode",
+            "integer_value": null,
+            "string_value": "variant_b",
+            "boolean_value": null,
+            "default_percentage_allocation": 0.0,
+            "key": "variant_b"
+          }
+        ]
+      },
+      "name": "Placebo: prove_fs002_broken (1795931026)",
+      "hypothesis": "Jepsen verification under fault=FS002_id_mismatch",
+      "status": "running",
+      "metrics": [
+        {
+          "id": 1,
+          "metric": 1,
+          "metric_name": "Metric placebo_prove_fs002_broken_1795931026",
+          "aggregation": "occurrence",
+          "direction": "up",
+          "expected_direction": "increase",
+          "created_at": "2026-11-29T05:43:51.052932Z"
+        }
+      ],
+      "created_at": "2026-11-29T05:43:51.012007Z",
+      "updated_at": "2026-11-29T05:43:53.319667Z",
+      "started_at": "2026-11-29T05:43:53.313348Z",
+      "ended_at": null,
+      "rollout_decision": null,
+      "rollout_variant": null
+    }
+  ]
+}

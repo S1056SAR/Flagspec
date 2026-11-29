@@ -1,0 +1,30 @@
+name: "FlagSpec — Flagsmith Experimentation Linter"
+description: "Statically catches Flagsmith Experimentation wiring bugs (FS001-FS005) in Python & TypeScript PRs."
+inputs:
+  paths:
+    description: "Space-separated paths to scan"
+    required: false
+    default: "."
+  manifest:
+    description: "Path to Flagsmith manifest JSON (optional)"
+    required: false
+    default: ""
+runs:
+  using: "composite"
+  steps:
+    - name: Set up Python
+      uses: actions/setup-python@v5
+      with:
+        python-version: "3.11"
+    - name: Install FlagSpec
+      shell: bash
+      run: pip install --quiet "${{ github.action_path }}"
+    - name: Run FlagSpec AST Lint
+      shell: bash
+      run: |
+        ARGS="${{ inputs.paths }}"
+        if [ -n "${{ inputs.manifest }}" ]; then
+          flagspec lint $ARGS --manifest "${{ inputs.manifest }}" --format github
+        else
+          flagspec lint $ARGS --format github
+        fi

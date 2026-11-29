@@ -1,0 +1,14 @@
+name: FlagSpec Experimentation Guard
+on:
+  pull_request:
+    branches: [main]
+
+jobs:
+  flagspec-lint:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ./
+        with:
+          paths: examples/checkout-demo
+          manifest: examples/checkout-demo/flagsmith-manifest.json

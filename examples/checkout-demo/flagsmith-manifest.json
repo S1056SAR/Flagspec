@@ -1,0 +1,24 @@
+{
+  "project_id": 1,
+  "env_key": "demo_env",
+  "features": [
+    {
+      "id": 10,
+      "name": "checkout_cta_copy",
+      "type": "MULTIVARIATE",
+      "multivariate_options": [
+        { "id": 1, "string_value": "one_click", "key": "one_click", "default_percentage_allocation": 50 }
+      ]
+    }
+  ],
+  "metrics": [
+    {
+      "id": 100,
+      "name": "Checkout Completed",
+      "definition": { "version": 1, "event": "checkout_completed" }
+    }
+  ],
+  "experiments": [
+    { "id": 50, "name": "Checkout CTA Test", "feature": 10, "status": "running" }
+  ]
+}
